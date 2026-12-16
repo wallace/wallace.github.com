@@ -4,6 +4,8 @@ Personal blog built with Jekyll and the Hyde theme. Visit at [blog.jonathanrwall
 
 ## Setup
 
+Requires Ruby 4.0 (pinned in `.ruby-version`; with rbenv, `rbenv install` picks it up).
+
 1. Install dependencies:
 ``` bash
     bundle install
@@ -65,6 +67,10 @@ Using the Hyde theme with customizations:
 
 The site is automatically deployed via GitHub Pages when changes are pushed to the main branch.
 
+GitHub Pages ignores the `Gemfile` and builds with its own pinned Jekyll (3.10) and default plugins. The `github-pages` gem can't install on Ruby 4, so the `Gemfile` lists that Jekyll version and those plugins directly to keep local builds matching production. `_config.yml` sets `timezone: UTC` for the same reason: post URLs depend on it.
+
+The Atom feed is served at `/atom.xml`, the URL used since the Octopress days, through jekyll-feed's `feed.path` setting.
+
 ## Local Development Commands
 
 ### Start the development server
@@ -82,9 +88,11 @@ bundle exec jekyll serve --drafts
 bundle exec jekyll build
 ```
 
-### Create a new post (replace TITLE)
+### Create a new post or draft (replace TITLE; uses jekyll-compose)
 ``` bash
 bundle exec jekyll post "TITLE"
+bundle exec jekyll draft "TITLE"
+bundle exec jekyll publish _drafts/title.md
 ```
 
 ## Writing Tips

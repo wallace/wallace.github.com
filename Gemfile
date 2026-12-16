@@ -2,19 +2,41 @@
 
 source 'https://rubygems.org'
 
-# Use a newer version of github-pages
-gem 'github-pages', '~> 228', group: :jekyll_plugins
+# The github-pages gem can't install on Ruby 4: every release, through 233,
+# needs commonmarker 0.x, which declares Ruby < 4.0. GitHub Pages ignores this
+# Gemfile and builds with its own pinned versions, so locally we run the same
+# Jekyll line Pages uses (3.10) with this site's plugins.
+gem 'jekyll', '~> 3.10'
+gem 'kramdown-parser-gfm'
 
-# Add csv gem to fix Ruby 3.4.0 compatibility
-gem 'csv'
-
-# If you have any plugins, put them here!
 group :jekyll_plugins do
   gem 'jekyll-feed'
   gem 'jekyll-paginate'
   gem 'jekyll-remote-theme'
   gem 'jekyll-sitemap'
+  gem 'jekyll-compose'
+
+  # GitHub Pages turns these on for every site; the github-pages gem used to
+  # pull them in. Posts use {% gist %}, and _config.yml asks for metadata.
+  gem 'jekyll-default-layout'
+  gem 'jekyll-gist'
+  gem 'jekyll-github-metadata'
+  gem 'jekyll-optional-front-matter'
+  gem 'jekyll-readme-index'
+  gem 'jekyll-relative-links'
+  gem 'jekyll-titles-from-headings'
 end
+
+# Lets jekyll-github-metadata retry GitHub API calls
+gem 'faraday-retry'
+
+# No longer default gems in Ruby 3.4+/4.0
+gem 'base64'
+gem 'bigdecimal'
+gem 'csv'
+gem 'logger'
+gem 'ostruct'
+gem 'webrick', '~> 1.7'
 
 # Windows and JRuby does not include zoneinfo files
 platforms :mingw, :x64_mingw, :mswin, :jruby do
@@ -24,9 +46,3 @@ end
 
 # Performance-booster for watching directories on Windows
 gem 'wdm', '~> 0.1', platforms: %i[mingw x64_mingw mswin]
-
-# Lock webrick to ensure compatibility
-gem 'webrick', '~> 1.7'
-
-# Add faraday-retry gem
-gem 'faraday-retry'

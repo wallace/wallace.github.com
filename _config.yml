@@ -14,12 +14,23 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
+# Keep the Octopress-era feed URL so existing subscribers keep working
+feed:
+  path: atom.xml
+
 # Hyde theme settings
 sidebar-about-description: "Levelling up in ALL the things"
 version: 2.0.0
 theme_color: theme-base-0d
 
 # Build settings
+# Setting exclude replaces Jekyll's defaults, so they are repeated here
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
 markdown: kramdown
 kramdown:
   input: GFM
@@ -29,6 +40,13 @@ paginate: 10
 paginate_path: "/page/:num/"
 excerpt_separator: "<!-- more -->"
 excerpt_link: "Read on &rarr;"
+
+# GitHub Pages builds in UTC; pin it so local post URLs match the live ones
+timezone: UTC
+
+# Don't fetch gist bodies for <noscript> fallbacks (matches GitHub Pages)
+gist:
+  noscript: false
 
 # Date format
 date_format: "%B %-d, %Y"
