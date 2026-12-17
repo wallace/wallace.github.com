@@ -8,7 +8,7 @@ categories:
 
 At [Big Nerd Ranch](https://web.archive.org/web/20140517163636/http://bignerdranch.com), we set up our [lita clone](https://github.com/jimmycuadra/lita) (a ruby based chat bot similar to [hubot](https://github.com/github/hubot)) so that it would generate Google hangout links for us that would allow us to quickly share the URL with a co-worker or client. But times, they be a changin'.
 
-<a href="https://web.archive.org/web/20161228054743/http://upload.wikimedia.org/wikipedia/commons/9/97/Barack_Obama_hangout.jpg" title="President Obama Google Hangout"><img https://web.archive.org/web/src="20140107022014im_/http://upload.wikimedia.org/wikipedia/commons/9/97/Barack_Obama_hangout.jpg" width="240" height="73" alt="president_obama_google_hangout"></a>
+<a href="https://web.archive.org/web/20161228054743/http://upload.wikimedia.org/wikipedia/commons/9/97/Barack_Obama_hangout.jpg" title="President Obama Google Hangout"><img src="https://web.archive.org/web/20140107022014im_/http://upload.wikimedia.org/wikipedia/commons/9/97/Barack_Obama_hangout.jpg" width="240" height="73" alt="president_obama_google_hangout"></a>
 
 <!-- more -->
 
