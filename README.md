@@ -4,7 +4,7 @@ Personal blog built with Jekyll and the Hyde theme. Visit at [blog.jonathanrwall
 
 ## Setup
 
-Requires Ruby 4.0 (pinned in `.ruby-version`; with rbenv, `rbenv install` picks it up).
+Requires Ruby 4.0. The version CI uses is set in `.github/workflows/check.yml`; with rbenv, run `rbenv local 4.0.10`.
 
 1. Install dependencies:
 ``` bash
