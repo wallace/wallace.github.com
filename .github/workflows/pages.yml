@@ -1,0 +1,64 @@
+# Builds the site with this repo's Gemfile, checks HTML and internal links,
+# and deploys to GitHub Pages from main. Pull requests build and check only.
+# External links are left out because they fail for reasons unrelated to a
+# change (rate limits, bot blocking, flaky hosts).
+#
+# Requires Settings > Pages > Source: "GitHub Actions". The custom domain is
+# set there too; the CNAME file is kept for reference.
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time; let an in-progress deploy finish
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          # Set here, not via .ruby-version, which isn't committed (globally ignored)
+          ruby-version: '4.0.10'
+          bundler-cache: true
+
+      - name: Build
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check HTML and internal links
+        run: bundle exec htmlproofer ./_site --disable-external --no-enforce-https
+
+      - name: Upload site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

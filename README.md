@@ -4,7 +4,7 @@ Personal blog built with Jekyll and the Hyde theme. Visit at [blog.jonathanrwall
 
 ## Setup
 
-Requires Ruby 4.0. The version CI uses is set in `.github/workflows/check.yml`; with rbenv, run `rbenv local 4.0.10`.
+Requires Ruby 4.0. The version the deploy uses is set in `.github/workflows/pages.yml`; with rbenv, run `rbenv local 4.0.10`.
 
 1. Install dependencies:
 ``` bash
@@ -67,13 +67,11 @@ Using the Hyde theme (`remote_theme: poole/hyde@v2.1.0`, pinned so upstream chan
 
 ## Deployment
 
-The site is automatically deployed via GitHub Pages when changes are pushed to the main branch.
-
-A GitHub Action (`.github/workflows/check.yml`) builds the site and checks HTML and internal links on every push and pull request. It reports problems but doesn't gate the Pages deploy.
+Pushing to `main` runs `.github/workflows/pages.yml`, which builds the site from this repo's `Gemfile` (Ruby 4, Jekyll 3.10), checks HTML and internal links, and deploys to GitHub Pages. A broken build or link stops the deploy. Pull requests get the build and check without deploying. Settings > Pages > Source must be "GitHub Actions"; the custom domain is set there too.
 
 Dead external links in old posts point at Wayback Machine snapshots from around the post's date.
 
-GitHub Pages ignores the `Gemfile` and builds with its own pinned Jekyll (3.10) and default plugins. The `github-pages` gem can't install on Ruby 4, so the `Gemfile` lists that Jekyll version and those plugins directly to keep local builds matching production. `_config.yml` sets `timezone: UTC` for the same reason: post URLs depend on it.
+The `github-pages` gem can't install on Ruby 4, so the `Gemfile` lists Jekyll 3.10 and the plugins GitHub Pages' old builder turned on (including `jekyll-gist`, which posts use). `_config.yml` sets `timezone: UTC` because post URLs depend on it and the site was historically built in UTC.
 
 The Atom feed is served at `/atom.xml`, the URL used since the Octopress days, through jekyll-feed's `feed.path` setting.
 

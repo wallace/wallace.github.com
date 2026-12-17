@@ -3,9 +3,9 @@
 source 'https://rubygems.org'
 
 # The github-pages gem can't install on Ruby 4: every release, through 233,
-# needs commonmarker 0.x, which declares Ruby < 4.0. GitHub Pages ignores this
-# Gemfile and builds with its own pinned versions, so locally we run the same
-# Jekyll line Pages uses (3.10) with this site's plugins.
+# needs commonmarker 0.x, which declares Ruby < 4.0. The site is built and
+# deployed by .github/workflows/pages.yml from this Gemfile, on Jekyll 3.10
+# (the line GitHub Pages' own builder used) with this site's plugins.
 gem 'jekyll', '~> 3.10'
 gem 'kramdown-parser-gfm'
 
@@ -48,7 +48,7 @@ end
 # Performance-booster for watching directories on Windows
 gem 'wdm', '~> 0.1', platforms: %i[mingw x64_mingw mswin]
 
-# Link and HTML checks on the built site (see .github/workflows/check.yml)
+# Link and HTML checks on the built site (see .github/workflows/pages.yml)
 group :test do
   gem 'html-proofer', '~> 5.0'
 end
