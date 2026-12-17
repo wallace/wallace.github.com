@@ -1,0 +1,34 @@
+# Builds the site and checks its HTML and internal links on every push and PR.
+# Deployment still happens through GitHub Pages' own build; this only reports
+# problems. External links are left out because they fail for reasons
+# unrelated to a change (rate limits, bot blocking, flaky hosts).
+name: Check site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+
+      - name: Build
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check HTML and internal links
+        run: bundle exec htmlproofer ./_site --disable-external --no-enforce-https

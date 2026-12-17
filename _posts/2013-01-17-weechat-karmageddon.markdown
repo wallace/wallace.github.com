@@ -6,11 +6,11 @@ comments: true
 categories: 
 ---
 
-At [Big Nerd Ranch](http://bignerdranch.com), we often times use [campfire](http://campfirenow.com/) for
+At [Big Nerd Ranch](https://web.archive.org/web/20120713073110/http://bignerdranch.com), we often times use [campfire](http://campfirenow.com/) for
 chat.  We've integrated the awesome [hubot](https://github.com/github/hubot) but
 with [our own little twist](https://github.com/bignerdranch/nerdbot).
 
-<a href="http://www.flickr.com/photos/furryscalyman/312129590/" title="Armageddon by Furryscaly, on Flickr"><img src="http://farm1.staticflickr.com/114/312129590_f32af2cc9e_m.jpg" width="173" height="240" alt="Armageddon"></a>
+<a href="http://www.flickr.com/photos/furryscalyman/312129590/" title="Armageddon by Furryscaly, on Flickr"><img src="https://farm1.staticflickr.com/114/312129590_f32af2cc9e_m.jpg" width="173" height="240" alt="Armageddon"></a>
 
 <!-- more -->
 

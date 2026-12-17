@@ -9,7 +9,7 @@ categories:
 Here's a task I've had to do many times and I'm always looking one or two (or
 all) of the commands up on the interwebz.
 
-<a href="http://www.flickr.com/photos/emrank/3291247985/" title="Sharing is caring - Oasis 21 by emrank, on Flickr"><img src="http://farm4.staticflickr.com/3196/3291247985_e1206ab814_m.jpg" width="180" height="240" alt="Sharing is caring - Oasis 21"></a>
+<a href="http://www.flickr.com/photos/emrank/3291247985/" title="Sharing is caring - Oasis 21 by emrank, on Flickr"><img src="https://farm4.staticflickr.com/3196/3291247985_e1206ab814_m.jpg" width="180" height="240" alt="Sharing is caring - Oasis 21"></a>
 
 How to setup file sharing between two unix users.
 

@@ -8,7 +8,7 @@ categories:
 
 We're halfway through the winter holidays and I'm not even close to halfway through my holiday vacation todo list. *sigh* But, there're good things a brewin'.
 
-<a href="http://www.flickr.com/photos/amagill/29207183/" title="Vancouver pan by AMagill, on Flickr"><img src="http://farm1.staticflickr.com/22/29207183_29437e18a9_m.jpg" width="240" height="75" alt="Vancouver pan"></a>
+<a href="http://www.flickr.com/photos/amagill/29207183/" title="Vancouver pan by AMagill, on Flickr"><img src="https://farm1.staticflickr.com/22/29207183_29437e18a9_m.jpg" width="240" height="75" alt="Vancouver pan"></a>
 
 <!-- more -->
 

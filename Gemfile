@@ -14,6 +14,7 @@ group :jekyll_plugins do
   gem 'jekyll-paginate'
   gem 'jekyll-remote-theme'
   gem 'jekyll-sitemap'
+  gem 'jekyll-seo-tag'
   gem 'jekyll-compose'
 
   # GitHub Pages turns these on for every site; the github-pages gem used to
@@ -46,3 +47,8 @@ end
 
 # Performance-booster for watching directories on Windows
 gem 'wdm', '~> 0.1', platforms: %i[mingw x64_mingw mswin]
+
+# Link and HTML checks on the built site (see .github/workflows/check.yml)
+group :test do
+  gem 'html-proofer', '~> 5.0'
+end

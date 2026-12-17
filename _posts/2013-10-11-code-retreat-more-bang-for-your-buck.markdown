@@ -11,7 +11,7 @@ Some time ago, I was asked (via email) by a company marketing representative "Wh
 sponsor a code retreat?" I couldn't believe my eyes! Are not the overwhelming advantages
 immediately and so completely compelling that I implicitly ask you to ask me if I'm [begging the question](http://begthequestion.info/)?
 
-<a href="http://www.flickr.com/photos/djrue/3392802896/" title="Untitled by ruben i, on Flickr"><img src="http://farm4.staticflickr.com/3628/3392802896_a0c6b79375_m.jpg" width="240" height="160" alt="Untitled"></a>
+<a href="http://www.flickr.com/photos/djrue/3392802896/" title="Untitled by ruben i, on Flickr"><img src="https://farm4.staticflickr.com/3628/3392802896_a0c6b79375_m.jpg" width="240" height="160" alt="Untitled"></a>
 
 <!-- more -->
 

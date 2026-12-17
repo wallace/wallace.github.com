@@ -8,7 +8,7 @@ categories:
 
 Back in [Weechat Karmageddon](http://blog.jonathanrwallace.com/blog/2013/01/17/weechat-karmageddon/), I spoke about a script I wrote to make giving hubot karma easy-peasy.  In this post, we'll talk about the rest of my weechat setup.
 
-<a href="http://www.flickr.com/photos/superfantastic/50088733/" title="Buddha dog by SuperFantastic, on Flickr"><img src="http://farm1.staticflickr.com/32/50088733_58935531ce_m.jpg" width="240" height="160" alt="Buddha dog"></a>
+<a href="https://web.archive.org/web/20130507081457/http://www.flickr.com/photos/superfantastic/50088733/" title="Buddha dog by SuperFantastic, on Flickr"><img src="https://web.archive.org/web/20131222130203im_/http://farm1.staticflickr.com/32/50088733_58935531ce_m.jpg" width="240" height="160" alt="Buddha dog"></a>
 
 <!-- more -->
 
@@ -27,7 +27,7 @@ Here's a quick list of scripts that I use regularly:
 
 - [weechat-notification-center-rb](https://github.com/wallace/weechat-notification-center-rb) -- notifies you in Mac OS X Notification center
 - [weechat-nerdbot-karma](https://github.com/wallace/weechat-nerdbot-karma) -- bestows karma, nerdbot style
-- [buffers.pl](http://www.weechat.org/scripts/source/buffers.pl.html/) -- lists your current buffers
+- [buffers.pl](https://web.archive.org/web/20161104082114/http://www.weechat.org/scripts/source/buffers.pl.html/) -- lists your current buffers
 - [urlgrab.py](http://www.weechat.org/scripts/source/urlgrab.py.html/) -- quickly open up links of the cat images shared by coworkers
 
 Once weechat has started, you may type ```/script help``` to get an interactive script manager.  Unofficial scripts will not be listed in the interactive script manager so you'll need to follow the installation instructions for [weechat-notification-center-rb](https://github.com/wallace/weechat-notification-center-rb) and [weechat-nerdbot-karma](https://github.com/wallace/weechat-nerdbot-karma).

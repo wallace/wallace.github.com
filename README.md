@@ -58,14 +58,20 @@ The `<!-- more -->` tag determines what shows on the home page as an excerpt.
 
 ## Theme
 
-Using the Hyde theme with customizations:
+Using the Hyde theme (`remote_theme: poole/hyde@v2.1.0`, pinned so upstream changes can't alter the site) with customizations:
 - Blue color scheme (`theme-base-0d`)
 - Custom sidebar styling
 - Modified layout for posts and pages
+- PT Sans and Abril Fatface self-hosted in `public/fonts/` (SIL OFL), loaded by `public/css/fonts.css`
+- Titles, descriptions, Open Graph and Twitter card tags from jekyll-seo-tag (`{% seo %}` in `_includes/head.html`)
 
 ## Deployment
 
 The site is automatically deployed via GitHub Pages when changes are pushed to the main branch.
+
+A GitHub Action (`.github/workflows/check.yml`) builds the site and checks HTML and internal links on every push and pull request. It reports problems but doesn't gate the Pages deploy.
+
+Dead external links in old posts point at Wayback Machine snapshots from around the post's date.
 
 GitHub Pages ignores the `Gemfile` and builds with its own pinned Jekyll (3.10) and default plugins. The `github-pages` gem can't install on Ruby 4, so the `Gemfile` lists that Jekyll version and those plugins directly to keep local builds matching production. `_config.yml` sets `timezone: UTC` for the same reason: post URLs depend on it.
 
@@ -86,6 +92,11 @@ bundle exec jekyll serve --drafts
 ### Build the site
 ``` bash
 bundle exec jekyll build
+```
+
+### Check the built site (HTML and internal links; CI runs the same check)
+``` bash
+bundle exec jekyll build && bundle exec htmlproofer ./_site --disable-external --no-enforce-https
 ```
 
 ### Create a new post or draft (replace TITLE; uses jekyll-compose)

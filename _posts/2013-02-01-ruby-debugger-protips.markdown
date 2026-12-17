@@ -13,7 +13,7 @@ Cisco Systems in 2000, where I became very familiar with
 But I've had my complaints about the state of debugging in ruby.  Read on to
 find how I've put my foot in my mouth.
 
-<a href="http://www.flickr.com/photos/charlottemorrall/3850109985/" title="Foot in mouth by {Charlotte.Morrall}, on Flickr"><img src="http://farm3.staticflickr.com/2436/3850109985_ec24eef5f3_m.jpg" width="240" height="163" alt="Foot in mouth"></a>
+<a href="http://www.flickr.com/photos/charlottemorrall/3850109985/" title="Foot in mouth by {Charlotte.Morrall}, on Flickr"><img src="https://farm3.staticflickr.com/2436/3850109985_ec24eef5f3_m.jpg" width="240" height="163" alt="Foot in mouth"></a>
 
 <!-- more -->
 

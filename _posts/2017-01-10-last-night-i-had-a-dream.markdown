@@ -10,7 +10,7 @@ _Edit: I wrote this back in November of 2016. Two days ago, 2016-01-08, my pater
 
 Last night, I had a dream. I dreamt of a woman so strong that she let love conquer death just to console her grandson. In my dream, she had yet to realize she had passed over to the other side and worried about giving me hugs and comfort.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/67828440@N05/31386343584/in/dateposted-public/" title="memaw-and-myself"><img src="https://c1.staticflickr.com/1/683/31386343584_0e66f5e7c9_n.jpg" width="320" height="229" alt="memaw-and-myself"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/67828440@N05/31386343584/in/dateposted-public/" title="memaw-and-myself"><img src="https://c1.staticflickr.com/1/683/31386343584_0e66f5e7c9_n.jpg" width="320" height="229" alt="memaw-and-myself"></a><script async src="https://embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 <!-- more -->
 
@@ -36,4 +36,4 @@ We're coming up on one of my most favorite times of the year, the winter holiday
 
 Here's the last picture I took of Memaw after Grandaddy's memorial service.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/67828440@N05/21314719794/in/datetaken/" title="Untitled"><img src="https://c3.staticflickr.com/6/5669/21314719794_27e5db7be5_n.jpg" width="320" height="240" alt="Untitled"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/67828440@N05/21314719794/in/datetaken/" title="Untitled"><img src="https://c3.staticflickr.com/6/5669/21314719794_27e5db7be5_n.jpg" width="320" height="240" alt="Untitled"></a><script async src="https://embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>

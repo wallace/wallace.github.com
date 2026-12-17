@@ -7,7 +7,7 @@ categories:
 
 Yikes, welcome back blog!
 
-<a href="http://www.flickr.com/photos/jlcernadas/6202682707/" title="2285-Tachiño by jl.cernadas, on Flickr"><img src="http://farm7.staticflickr.com/6165/6202682707_b93fde3a93_m.jpg" width="240" height="184" alt="2285-Tachiño"></a>
+<a href="http://www.flickr.com/photos/jlcernadas/6202682707/" title="2285-Tachiño by jl.cernadas, on Flickr"><img src="https://farm7.staticflickr.com/6165/6202682707_b93fde3a93_m.jpg" width="240" height="184" alt="2285-Tachiño"></a>
 
 <!-- more -->
 
@@ -24,5 +24,5 @@ Kristina and I've also added [one to my
 family](http://www.flickr.com/photos/67828440@N05/sets/72157631687345524/). <a
 href="http://www.flickr.com/photos/67828440@N05/8235066830/" title="upload by
 Jonathan R Wallace, on Flickr"><img
-src="http://farm9.staticflickr.com/8487/8235066830_931a7108a3_m.jpg" width="240"
+src="https://farm9.staticflickr.com/8487/8235066830_931a7108a3_m.jpg" width="240"
 height="240" alt="upload"></a>

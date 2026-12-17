@@ -7,12 +7,12 @@ categories:
 ---
 
 There's only question that I've been asked more than "What do I do to learn how
-to program?"[\*](#question). I'm pretty certain that the programming focused question will
+to program?"[\*]({% post_url 2017-01-01-so-you-want-to-learn-how-to-program %}#question). I'm pretty certain that the programming focused question will
 surpass the current champion sometime in 2017. In this post, I'll answer how to
 learn to program at a high level, follow up with some concrete references for
 getting started as well as my roadmap for Ruby and Rails.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/rcpl/3969420357/in/photolist-73Ljo2-nUHdqP-cLQ2pA-rMWtFu-cgwn5-o9zKDL-8JZyip-psr9mZ-5VsNnJ-66DDmf-DHS6Qw-bLJ2ua-bLJ2RH-6WtRoh-fa5NsN-bxPk1u-bLJ2gT-bLLfcn-bLJ1o4-bLJ2rV-bxPknQ-bxPkPQ-bxRpQs-bLLjpr-bxRxHm-bxPjjC-bLJ3EK-bxPje7-bxPkpY-bxRoHL-bLJ3b6-bxPkyq-9yGACj-bLL6ER-bLJ1xD-phfvvL-bLLfa6-bLJ1JT-bLJ1vD-bxRCQJ-bLJ1BR-bLGvA2-bxPkMU-bLJ22X-bLL6MD-bLJ1DP-bxPkw9-8nVeLx-pytkiv-otRtyE" title="Drop-In Programming"><img src="https://c6.staticflickr.com/3/2492/3969420357_fa85157081.jpg" width="500" height="333" alt="Drop-In Programming"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/rcpl/3969420357/in/photolist-73Ljo2-nUHdqP-cLQ2pA-rMWtFu-cgwn5-o9zKDL-8JZyip-psr9mZ-5VsNnJ-66DDmf-DHS6Qw-bLJ2ua-bLJ2RH-6WtRoh-fa5NsN-bxPk1u-bLJ2gT-bLLfcn-bLJ1o4-bLJ2rV-bxPknQ-bxPkPQ-bxRpQs-bLLjpr-bxRxHm-bxPjjC-bLJ3EK-bxPje7-bxPkpY-bxRoHL-bLJ3b6-bxPkyq-9yGACj-bLL6ER-bLJ1xD-phfvvL-bLLfa6-bLJ1JT-bLJ1vD-bxRCQJ-bLJ1BR-bLGvA2-bxPkMU-bLJ22X-bLL6MD-bLJ1DP-bxPkw9-8nVeLx-pytkiv-otRtyE" title="Drop-In Programming"><img src="https://c6.staticflickr.com/3/2492/3969420357_fa85157081.jpg" width="500" height="333" alt="Drop-In Programming"></a><script async src="https://embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 <!-- more -->
 
@@ -54,11 +54,11 @@ For beginners with no experience with software development, [check out scratch](
 
 There are numerous other resources for getting started.
 
-[Band of Coders Girls Academy](http://bandofcoders.com/girlsacademy/)
+[Band of Coders Girls Academy](https://web.archive.org/web/20161015225352/http://bandofcoders.com/girlsacademy/)
 [Girls Who Code](http://girlswhocode.com/)
 [Black Girls Code](http://www.blackgirlscode.com/)
 [WIT Girls](http://www.mywit.org/wit-participate/wit-girls/)
-[100 Girls of Code (in Conyers, GA)](http://www.100girlsofcode.com/conyers-ga.html)
+[100 Girls of Code (in Conyers, GA)](https://web.archive.org/web/20161109231618/http://www.100girlsofcode.com/conyers-ga.html)
 
 These two links will help you find the nearest support group.
 [Code.org](https://code.org/learn/local)
@@ -101,4 +101,4 @@ your successes.  Do not take mistakes or failure personally. Know that
 programming is a continual effort to learn new information on a daily, weekly
 and monthly basis. 
 
-<a name="question">*</a>. "Have you cleaned your room?"
+<span id="question">*</span>. "Have you cleaned your room?"

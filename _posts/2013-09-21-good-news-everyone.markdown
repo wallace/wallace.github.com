@@ -8,7 +8,7 @@ categories:
 
 I've got some great news related to this image. And I've got a new skill.
 
-<a href="http://www.flickr.com/photos/annspan/5349619008/" title="The Pool at Loews by baekken, on Flickr"><img src="http://farm6.staticflickr.com/5282/5349619008_df3dc3ecd5_m.jpg" width="240" height="180" alt="The Pool at Loews"></a>
+<a href="http://www.flickr.com/photos/annspan/5349619008/" title="The Pool at Loews by baekken, on Flickr"><img src="https://farm6.staticflickr.com/5282/5349619008_df3dc3ecd5_m.jpg" width="240" height="180" alt="The Pool at Loews"></a>
 
 <!-- more -->
 
@@ -22,7 +22,7 @@ Callie's sick, I can comfort and nurse her back to health.
 
 When thinking about which niche of software development would grant me that
 freedom with a healthy dose of job security, I quickly settled on web
-development. A few years into my web development career, I landed at [Big Nerd Ranch](http://bignerdranch.com) (née Highgroove Studios [before the merger](http://www.bignerdranch.com/highgroove)). At Big Nerd Ranch, I found a
+development. A few years into my web development career, I landed at [Big Nerd Ranch](https://web.archive.org/web/20140517163636/http://bignerdranch.com) (née Highgroove Studios [before the merger](https://web.archive.org/web/20130919124756/http://www.bignerdranch.com/highgroove)). At Big Nerd Ranch, I found a
 company whose values matched mine which would allow me to work when I want and
 from where I want.
 
@@ -34,7 +34,7 @@ attended. I loved learning from them and I wanted to share my passion for a
 technology that facilitated me reaching my professional goals.
 
 It took a while but earlier this year I had the pleasure of presenting at
-[RubyConfIndia](http://rubyconfindia.org/2013/) where my talk [was well received](http://www.youtube.com/watch?v=T9JRsNJSpcs).
+[RubyConfIndia](https://web.archive.org/web/20130901124206/http://rubyconfindia.org/2013/) where my talk [was well received](http://www.youtube.com/watch?v=T9JRsNJSpcs).
 Success!!  I was honored to be accepted and grateful that I work at a place that was
 supportive (Big Nerd Ranch paid for my trip!) but I knew that I had more to do.
 
@@ -42,9 +42,9 @@ Before RubyConfIndia, my favorite Ruby conference was always RubyConf. Though I
 love regional conferences, especially RubyHoedown, the breadth and depth of
 RubyConf presentations always energized me more than any other conference. So it
 is with great pleasure that I'm able to announce that I've been accepted to
-speak at [RubyConf 2013 - Miami Beach](http://rubyconf.org/program).
+speak at [RubyConf 2013 - Miami Beach](https://web.archive.org/web/20130925055832/http://rubyconf.org/program).
 
-<a href="http://http://rubyconf.org/program" title="good_news_everyone_im_speaking_at_rubyconf_in_miami"><img src="http://wallace-personal-images.s3.amazonaws.com/good_news_rubyconf.png" width="240" height="184" alt="good_news_everyone_im_speaking_at_rubyconf_in_miami"></a>
+<a href="https://web.archive.org/web/20130925055832/http://rubyconf.org/program" title="good_news_everyone_im_speaking_at_rubyconf_in_miami"><img src="/assets/images/good_news_rubyconf.png" width="240" height="184" alt="good_news_everyone_im_speaking_at_rubyconf_in_miami"></a>
 
 
 ### More Skills
@@ -55,4 +55,4 @@ learn for some time now, making gifs where only one part of it moves.
 
 Check it out!
 
-<img src="http://wallace-personal-images.s3.amazonaws.com/optimized_callie.gif" width="360" height="480" />
+<img src="/assets/images/optimized_callie.gif" width="360" height="480" alt="Animated GIF of Callie where only one part moves" />

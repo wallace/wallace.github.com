@@ -11,7 +11,7 @@ death, August 20th, 2015. For some insight into my writing process, I tend to
 procrastinate an incredible amount while my conscious mind comes of with bon
 mots that "I can't wait to incorporate into the final product." Ugh.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/67828440@N05/20712358293/in/dateposted-public/" title="grandaddy &amp; chloe"><img src="https://farm6.staticflickr.com/5637/20712358293_1ab495a0d1_n.jpg" width="320" height="240" alt="grandaddy &amp; chloe"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/67828440@N05/20712358293/in/dateposted-public/" title="grandaddy &amp; chloe"><img src="https://farm6.staticflickr.com/5637/20712358293_1ab495a0d1_n.jpg" width="320" height="240" alt="grandaddy &amp; chloe"></a><script async src="https://embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 <!-- more -->
 
@@ -93,5 +93,5 @@ begun to appreciate.
 I won't regret the time spent with my kids, their kids or my family. And they
 won't either. I miss you Grandaddy.
 
-<iframe src="//player.vimeo.com/hubnut/album/3532229?color=44bbff&amp;background=000000&amp;slideshow=0&amp;video_title=1&amp;video_byline=1" width="400" height="300" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
-<a href="https://vimeo.com/couchmode/album/3532229">Mobile link</a>
+<iframe src="https://vimeo.com/showcase/3532229/embed" width="400" height="300" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+<a href="https://vimeo.com/showcase/3532229">Mobile link</a>

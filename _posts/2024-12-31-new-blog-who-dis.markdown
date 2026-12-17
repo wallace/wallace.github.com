@@ -7,7 +7,7 @@ categories: [blog, jekyll]
 
 Time for a refresh! I've migrated this blog from Octopress to a clean Jekyll setup using the Hyde theme. Here's what changed and why.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/eyesore9/40710356360/in/photolist-252rdBS-2ezF2TM-2kYLf1g-2owVzja-BtE8A-c3JyL-dFhPr4-25Ct3HF-cHH4u-2g9aa1H-6uAMV4-2cGaid2-iEzQ7C-5tn5AL-2mVUnza-9F1NTN-pbyf9X-8tQGvN-2kRNmYF-2naHQGK-5PDPiA-3iVT25-hQGg3y-7th8Q4-2oraEJA-oitFgU-QTAKGu-LmpSek-7rvN3o-ziPzU-2mVFvjK-S1nYxm-oiu8vf-2gX4DTG-oiu1tk-ozGMUc-3i2WmU-cY7jpu-neE448-ozYB9r-ziQps-4AAL9k-nUEAae-9CReHB-ozYFYM-6nvYPK-2mUvP9f-ozLxeA-qZ1a74-2DGDA" title="Renewal"><img src="https://live.staticflickr.com/1748/40710356360_abb5a828c3_m.jpg" width="240" height="240" alt="Renewal"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/eyesore9/40710356360/in/photolist-252rdBS-2ezF2TM-2kYLf1g-2owVzja-BtE8A-c3JyL-dFhPr4-25Ct3HF-cHH4u-2g9aa1H-6uAMV4-2cGaid2-iEzQ7C-5tn5AL-2mVUnza-9F1NTN-pbyf9X-8tQGvN-2kRNmYF-2naHQGK-5PDPiA-3iVT25-hQGg3y-7th8Q4-2oraEJA-oitFgU-QTAKGu-LmpSek-7rvN3o-ziPzU-2mVFvjK-S1nYxm-oiu8vf-2gX4DTG-oiu1tk-ozGMUc-3i2WmU-cY7jpu-neE448-ozYB9r-ziQps-4AAL9k-nUEAae-9CReHB-ozYFYM-6nvYPK-2mUvP9f-ozLxeA-qZ1a74-2DGDA" title="Renewal"><img src="https://live.staticflickr.com/1748/40710356360_abb5a828c3_m.jpg" width="240" height="240" alt="Renewal"/></a><script async src="https://embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 <!-- more -->
 

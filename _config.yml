@@ -1,18 +1,22 @@
 # Site settings
 title: Two minute spates
 subtitle: Levelling up in ALL the things
+# jekyll-seo-tag titles the home page "title | tagline"
+tagline: Levelling up in ALL the things
 author: Jonathan R Wallace
-description: Leadership, management, entrepreneurship, and software development -— and some other life stuff too.
+description: Leadership, management, entrepreneurship, and software development — and some other life stuff too.
 url: https://blog.jonathanrwallace.com
 baseurl: ""
 
 # Theme settings
-remote_theme: poole/hyde
+# Pinned so upstream changes can't alter the site unannounced (v2.1.0 = master as of 2015)
+remote_theme: poole/hyde@v2.1.0
 plugins:
   - jekyll-remote-theme
   - jekyll-paginate
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 # Keep the Octopress-era feed URL so existing subscribers keep working
 feed:
